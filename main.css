@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #ffffff;
+    color: #111517;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+body.dark-mode {
+    background-color: #202c37;
+    color: #ffffff;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+.container {
+    width: 100;
+    margin-left: auto;
+    margin-right: auto;
+    padding-right: 25px;
+    padding-left: 25px;
+    max-width: 1280px;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;    
+    padding-top: 24px;
+    padding-bottom: 24px;
+    margin-bottom: 62px;
+}
+.logo {
+}
+.rasm {
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 100%;
+    color: #111517;
+}
+.btn {
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
+.rasm1 {
+}
+
+.sec1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+.inputt {
+    padding: 18px 270px 18px 24px;
+
+}
+
+.jadval{
+    padding: 18px 77px 18px 24px
+
+
+}
+
+
+.sec2 {
+}
+.flags {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.flag {
+    width: 264px;
+    max-height: 336px;  
+    border: 1px solid red;  
+}
+body.dark-mode .flag {
+    background-color: #2b3945;
+    border-color: #43515d;
+}
+body.dark-mode .btn {
+    background-color: #202c37;
+}
+body.dark-mode .inputt,
+body.dark-mode .jadval {
+    background-color: #2b3945;
+    color: #ffffff;
+    border-color: #43515d;
+}
+.teks{
+    /* padding: 24px 91px 46px 24px; */
+
+
+}
+.bayro {
+    width: 264px;
+    height: 160px;
+}
+.h11 {
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 16px;
+    margin-top: 24px;
+    margin-left: 24px;
+}
+.pp {
+    margin-left: 24px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    margin-bottom: 46px;
+}
+
+.flags2{
+    margin-top: 75px;
+    display: flex;
+     justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 45px;
+}
