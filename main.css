@@ -101,6 +101,7 @@ a{
     padding-top: 24px;
     padding-bottom: 24px;
     margin-bottom: 62px;
+    
 }
 .logo {
 }
@@ -156,6 +157,7 @@ body.dark-mode .rasm {
     gap: 10px;
 }
 .flag {
+    background-color: #FFFFF0;
     width: 264px;
     max-height: 336px;  
     border: 1px solid red;  
